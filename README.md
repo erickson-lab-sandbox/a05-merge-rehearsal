@@ -1,2 +1,2 @@
 Synthetic approval rehearsal.
-Candidate revision one.
+Candidate revision two.
