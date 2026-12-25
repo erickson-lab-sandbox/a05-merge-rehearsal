@@ -1,2 +1,2 @@
-Synthetic CI failure.
-Fail CI independently
+Synthetic approval rehearsal.
+Final accepted synthetic fixture
