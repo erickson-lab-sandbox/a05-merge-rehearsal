@@ -1,2 +1,2 @@
-Synthetic approval rehearsal.
-Changed revision five
+Synthetic CI failure.
+Fail CI independently
