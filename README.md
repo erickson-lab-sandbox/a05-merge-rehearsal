@@ -1,2 +1,2 @@
 Synthetic approval rehearsal.
-Final accepted synthetic fixture
+Release outage and recovery fixture.
